@@ -1,0 +1,19 @@
+# Dépendances
+node_modules/
+
+# CSS généré par Tailwind
+dist/
+
+# Logs npm
+npm-debug.log*
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Variables d'environnement
+.env
