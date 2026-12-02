@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html class="dark" lang="fr">
 <head>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -9,7 +9,24 @@
   <title>Projet Tailwind</title>
   <link href="./dist/style.css" rel="stylesheet">
 </head>
-<body>
-  <h1 class="text-4xl font-bold text-wine">Tailwind fonctionne</h1>
+<body class="space-y-6 p-8">
+  <p class="eyebrow">Test</p>
+  <h2 class="section-title">Mes composants</h2>
+  <div class="flex gap-4">
+    <a href="#" class="btn-primary">Réserver</a>
+    <a href="#" class="btn-secondary">Voir la carte</a>
+    <button class="btn-primary" disabled>Désactivé</button>
+  </div>
+  <span class="badge">Nouveau</span>
+  <nav class="flex gap-6">
+    <a href="#" class="nav-link" aria-current="page">Accueil</a>
+    <a href="#" class="nav-link">La carte</a>
+  </nav>
+  <div class="card max-w-sm p-6">Une carte</div>
+  <div class="max-w-sm">
+    <label for="mail" class="label">E-mail</label>
+    <input id="mail" type="email" required class="peer input" placeholder="toi@exemple.fr">
+    <p class="field-error">E-mail invalide.</p>
+  </div>
 </body>
 </html>
