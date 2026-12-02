@@ -18,3 +18,42 @@
   /* arrondi des cartes */
   --radius-card: 1.5rem;
 }
+
+/* mes utilitaires */
+@utility container-page {
+  @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+}
+
+@utility focus-ring {
+  @apply focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold;
+}
+
+/* styles de base */
+@layer base {
+  html {
+    @apply scroll-smooth motion-reduce:scroll-auto;
+  }
+
+  body {
+    @apply bg-cream font-sans text-stone-800 antialiased dark:bg-stone-950 dark:text-stone-200;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display;
+  }
+
+  /* pour que les champs date, select... passent aussi en sombre */
+  .dark {
+    color-scheme: dark;
+  }
+
+  /* enlève la petite flèche des <summary> (menu burger, faq) */
+  summary {
+    @apply cursor-pointer list-none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}

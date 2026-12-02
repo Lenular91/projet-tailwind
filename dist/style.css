@@ -6,7 +6,9 @@
     --font-sans: "Inter", system-ui, sans-serif;
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
-    --color-blue-600: oklch(54.6% 0.245 262.881);
+    --color-stone-200: oklch(92.3% 0.003 48.717);
+    --color-stone-800: oklch(26.8% 0.007 34.298);
+    --color-stone-950: oklch(14.7% 0.004 49.25);
     --text-4xl: 2.25rem;
     --text-4xl--line-height: calc(2.5 / 2.25);
     --font-weight-bold: 700;
@@ -14,6 +16,7 @@
     --default-mono-font-family: var(--font-mono);
     --color-wine: #7a1f2b;
     --color-cream: #faf6ef;
+    --font-display: "Fraunces", Georgia, serif;
   }
 }
 @layer base {
@@ -165,9 +168,6 @@
   }
 }
 @layer utilities {
-  .bg-cream {
-    background-color: var(--color-cream);
-  }
   .text-4xl {
     font-size: var(--text-4xl);
     line-height: var(--tw-leading, var(--text-4xl--line-height));
@@ -176,11 +176,42 @@
     --tw-font-weight: var(--font-weight-bold);
     font-weight: var(--font-weight-bold);
   }
-  .text-blue-600 {
-    color: var(--color-blue-600);
-  }
   .text-wine {
     color: var(--color-wine);
+  }
+}
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    @media (prefers-reduced-motion: reduce) {
+      scroll-behavior: auto;
+    }
+  }
+  body {
+    background-color: var(--color-cream);
+    font-family: var(--font-sans);
+    color: var(--color-stone-800);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    &:where(.dark, .dark *) {
+      background-color: var(--color-stone-950);
+    }
+    &:where(.dark, .dark *) {
+      color: var(--color-stone-200);
+    }
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+  }
+  .dark {
+    color-scheme: dark;
+  }
+  summary {
+    cursor: pointer;
+    list-style-type: none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
   }
 }
 @property --tw-font-weight {
