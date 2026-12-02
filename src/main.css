@@ -1,1 +1,20 @@
 @import "tailwindcss";
+
+/* mode sombre activé avec la classe .dark sur <html> */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* couleurs du resto */
+  --color-wine: #7a1f2b;
+  --color-wine-dark: #5e1721; /* pour le hover des boutons */
+  --color-olive: #556b2f;
+  --color-gold: #d4a24c;
+  --color-cream: #faf6ef;
+
+  /* polices */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  /* arrondi des cartes */
+  --radius-card: 1.5rem;
+}
