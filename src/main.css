@@ -83,7 +83,7 @@
 
   /* petit texte au-dessus des titres */
   .eyebrow {
-    @apply text-xs font-bold tracking-widest text-olive uppercase dark:text-gold;
+    @apply text-sm font-medium text-olive dark:text-gold;
   }
 
   .section-title {
@@ -108,4 +108,10 @@
   .field-error {
     @apply mt-1 hidden text-sm text-red-700 peer-user-invalid:block dark:text-red-400;
   }
+
+    /* liens du menu mobile */
+  .mobile-link {
+    @apply block rounded py-3 font-medium text-stone-700 transition-colors focus-ring hover:text-wine aria-[current=page]:font-semibold aria-[current=page]:text-wine dark:text-stone-300 dark:hover:text-gold dark:aria-[current=page]:text-gold;
+  }
 }
+
