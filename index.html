@@ -175,6 +175,104 @@
           </li>
         </ul>
       </section>
+      <!-- burgers signature -->
+      <section class="container-page py-16 lg:py-24">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <h2 class="section-title">Nos burgers signature</h2>
+          <a href="carte.html" class="nav-link w-fit text-base">Voir toute la carte</a>
+        </div>
+
+        <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <!-- grande carte : passe à l'horizontale avec @xl (container query) -->
+          <article
+            class="group card @container relative has-[a:focus-visible]:ring-2 has-[a:focus-visible]:ring-gold sm:col-span-2">
+            <div class="flex h-full flex-col @xl:flex-row">
+              <div class="relative overflow-hidden @xl:w-1/2">
+                <img
+                  src="assets/img/burger-double.jpg"
+                  alt="Double burger au bœuf, cheddar fondu et viande séchée"
+                  class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100 @xl:aspect-auto @xl:h-full" />
+                <span class="badge absolute top-4 left-4">Le plus commandé</span>
+              </div>
+              <div class="flex flex-1 flex-col p-6 @xl:justify-center @xl:p-10">
+                <h3 class="text-2xl font-bold text-stone-900 @xl:text-4xl dark:text-white">
+                  <!-- le after: étire le lien sur toute la carte -->
+                  <a href="carte.html" class="rounded after:absolute after:inset-0 focus-visible:outline-none">
+                    Le Double
+                  </a>
+                </h3>
+                <p class="mt-3 text-stone-600 @xl:text-lg dark:text-stone-400">
+                  Deux steaks de bœuf, double cheddar, oignons confits et sauce maison.
+                </p>
+                <p class="mt-6 text-xl font-bold text-wine dark:text-gold">16 €</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="group card @container relative has-[a:focus-visible]:ring-2 has-[a:focus-visible]:ring-gold">
+            <div class="overflow-hidden">
+              <img
+                src="assets/img/burger-classique.jpg"
+                alt="Burger avec salade, tomate et cheddar"
+                class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100" />
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-stone-900 dark:text-white">
+                <a href="carte.html" class="rounded after:absolute after:inset-0 focus-visible:outline-none">
+                  Le Classique
+                </a>
+              </h3>
+              <p class="mt-2 text-stone-600 dark:text-stone-400">Bœuf, cheddar, salade, tomate, oignon rouge.</p>
+              <p class="mt-4 text-lg font-bold text-wine dark:text-gold">12 €</p>
+            </div>
+          </article>
+
+          <article class="group card @container relative has-[a:focus-visible]:ring-2 has-[a:focus-visible]:ring-gold">
+            <div class="relative overflow-hidden">
+              <img
+                src="assets/img/burger-bacon.jpg"
+                alt="Burger au bacon grillé et cheddar"
+                class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100" />
+              <span class="badge absolute top-4 left-4 bg-olive">Nouveau</span>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-stone-900 dark:text-white">
+                <a href="carte.html" class="rounded after:absolute after:inset-0 focus-visible:outline-none">
+                  Le Bacon
+                </a>
+              </h3>
+              <p class="mt-2 text-stone-600 dark:text-stone-400">Bacon grillé, cheddar, pickles et sauce barbecue.</p>
+              <p class="mt-4 text-lg font-bold text-wine dark:text-gold">14 €</p>
+            </div>
+          </article>
+
+          <article class="group card @container relative has-[a:focus-visible]:ring-2 has-[a:focus-visible]:ring-gold">
+            <div class="overflow-hidden">
+              <img
+                src="assets/img/frites.jpg"
+                alt="Frites maison au parmesan et persil dans un panier"
+                class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100" />
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-stone-900 dark:text-white">
+                <a href="carte.html" class="rounded after:absolute after:inset-0 focus-visible:outline-none">
+                  Frites au parmesan
+                </a>
+              </h3>
+              <p class="mt-2 text-stone-600 dark:text-stone-400">Frites maison, parmesan râpé et persil frais.</p>
+              <p class="mt-4 text-lg font-bold text-wine dark:text-gold">5 €</p>
+            </div>
+          </article>
+
+          <!-- dernière case : lien vers la carte -->
+          <a
+            href="carte.html"
+            class="flex flex-col justify-end rounded-card bg-linear-to-br from-wine to-wine-dark p-8 text-white focus-ring transition hover:shadow-xl motion-safe:hover:-translate-y-1">
+            <span class="font-display text-2xl font-bold">Toute la carte</span>
+            <span class="mt-2 text-white/80">Burgers, accompagnements, desserts et boissons.</span>
+          </a>
+        </div>
+      </section>
     </main>
 
     <footer class="bg-stone-900 text-sm text-stone-400 dark:border-t dark:border-stone-800 dark:bg-black">
