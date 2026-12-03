@@ -26,10 +26,10 @@ Ouvrir ensuite `index.html` dans le navigateur. Garder `npm run dev` lancé pend
 
 ## Scripts
 
-| Commande | Description |
-|---|---|
-| `npm run dev` | Génère le CSS et surveille les modifications |
-| `npm run build` | Génère le CSS minifié |
+| Commande         | Description                                  |
+| ---------------- | -------------------------------------------- |
+| `npm run dev`    | Génère le CSS et surveille les modifications |
+| `npm run build`  | Génère le CSS minifié                        |
 | `npm run format` | Formate le code et trie les classes Tailwind |
 
 ## Structure du projet
@@ -52,13 +52,13 @@ Ouvrir ensuite `index.html` dans le navigateur. Garder `npm run dev` lancé pend
 
 Couleurs définies dans `@theme` (`src/main.css`) :
 
-| Nom | Valeur | Utilisation |
-|---|---|---|
-| `wine` | `#7a1f2b` | Couleur principale, boutons, titres |
-| `wine-dark` | `#5e1721` | Survol des boutons |
-| `olive` | `#556b2f` | Couleur secondaire |
-| `gold` | `#d4a24c` | Accents en mode sombre, contour du focus |
-| `cream` | `#faf6ef` | Fond en mode clair |
+| Nom         | Valeur    | Utilisation                              |
+| ----------- | --------- | ---------------------------------------- |
+| `wine`      | `#7a1f2b` | Couleur principale, boutons, titres      |
+| `wine-dark` | `#5e1721` | Survol des boutons                       |
+| `olive`     | `#556b2f` | Couleur secondaire                       |
+| `gold`      | `#d4a24c` | Accents en mode sombre, contour du focus |
+| `cream`     | `#faf6ef` | Fond en mode clair                       |
 
 Polices : **Fraunces** pour les titres (`font-display`), **Inter** pour le texte (`font-sans`).
 
@@ -66,16 +66,16 @@ Polices : **Fraunces** pour les titres (`font-display`), **Inter** pour le texte
 
 À utiliser sur toutes les pages plutôt que de recopier de longues listes de classes.
 
-| Classe | Rôle |
-|---|---|
-| `container-page` | Conteneur centré avec marges latérales |
-| `focus-ring` | Contour visible au focus clavier |
-| `btn-primary` / `btn-secondary` | Boutons |
-| `card` | Carte (fond, bordure, arrondi) |
-| `badge` | Petite étiquette |
-| `eyebrow` / `section-title` | Sur-titre et titre de section |
-| `nav-link` / `mobile-link` | Liens du menu (ordinateur / mobile) |
-| `footer-link` | Liens du pied de page |
+| Classe                            | Rôle                                     |
+| --------------------------------- | ---------------------------------------- |
+| `container-page`                  | Conteneur centré avec marges latérales   |
+| `focus-ring`                      | Contour visible au focus clavier         |
+| `btn-primary` / `btn-secondary`   | Boutons                                  |
+| `card`                            | Carte (fond, bordure, arrondi)           |
+| `badge`                           | Petite étiquette                         |
+| `eyebrow` / `section-title`       | Sur-titre et titre de section            |
+| `nav-link` / `mobile-link`        | Liens du menu (ordinateur / mobile)      |
+| `footer-link`                     | Liens du pied de page                    |
 | `label` / `input` / `field-error` | Champs de formulaire et message d'erreur |
 
 Une classe utilitaire ajoutée à côté d'un composant le surcharge, par exemple `btn-primary px-4 py-2 text-sm`.
@@ -99,12 +99,12 @@ Une classe utilitaire ajoutée à côté d'un composant le surcharge, par exempl
 
 ## Équipe et répartition des tâches
 
-| Membre | Partie |
-|---|---|
+| Membre                   | Partie                                                                                                                             |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
 | Antoine BENJAMIN PIERROT | **Socle commun** : thème, composants et utilitaires (`main.css`), header avec menu burger, footer, mode sombre<br>**Page Accueil** |
-| Nour-Elhouda EL-BAZ | **Page La carte** : onglets, filtres, cartes de plats, badges, effets au survol |
-| Alicia NAGULESWARAN | **Page Réservation** : formulaire complet, validation HTML et Tailwind, page de confirmation |
-| Anis ABDAT | **Page Le restaurant** : histoire, équipe, galerie avec modale<br>**Page Contact / FAQ** : accordéon, formulaire de contact |
+| Nour-Elhouda EL-BAZ      | **Page La carte** : onglets, filtres, cartes de plats, badges, effets au survol                                                    |
+| Alicia NAGULESWARAN      | **Page Réservation** : formulaire complet, validation HTML et Tailwind, page de confirmation                                       |
+| Anis ABDAT               | **Page Le restaurant** : histoire, équipe, galerie avec modale<br>**Page Contact / FAQ** : accordéon, formulaire de contact        |
 
 ## Améliorations envisageables
 
