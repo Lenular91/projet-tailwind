@@ -121,8 +121,34 @@
       </div>
     </header>
 
-    <main id="contenu" class="container-page flex-1 py-20">
-      <p>Contenu de la page (à venir)</p>
+    <main id="contenu" class="flex-1">
+      <!-- hero : texte à gauche, photo à droite -->
+      <section class="container-page grid items-center gap-12 py-16 lg:grid-cols-2 lg:py-24">
+        <div>
+          <h1 class="text-4xl leading-tight font-bold text-stone-900 sm:text-5xl lg:text-6xl dark:text-white">
+            Une table où l'on prend le temps.
+          </h1>
+          <p class="mt-6 max-w-md text-lg leading-relaxed text-stone-600 dark:text-stone-400">
+            Cuisine maison et produits du marché, du mardi au dimanche, au cœur de Lyon.
+          </p>
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a href="reservation.html" class="btn-primary">Réserver une table</a>
+            <a href="carte.html" class="btn-secondary">Voir la carte</a>
+          </div>
+        </div>
+
+        <!-- photo + petite carte horaires posée dessus -->
+        <div class="relative">
+          <img
+            src="assets/img/hero.jpg"
+            alt="Table dressée avec une assiette et des verres de vin"
+            class="aspect-[4/5] w-full rounded-card object-cover shadow-xl sm:aspect-[4/3] lg:aspect-[4/5]" />
+          <div class="card absolute -bottom-6 left-4 px-5 py-4 sm:left-6">
+            <p class="text-sm font-semibold text-stone-900 dark:text-white">Ouvert ce soir</p>
+            <p class="text-sm text-stone-600 dark:text-stone-400">19h – 22h30</p>
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer class="bg-stone-900 text-sm text-stone-400 dark:border-t dark:border-stone-800 dark:bg-black">
