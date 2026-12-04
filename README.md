@@ -106,6 +106,22 @@ Une classe utilitaire ajoutée à côté d'un composant le surcharge, par exempl
 | Alicia NAGULESWARAN      | **Page Réservation** : formulaire complet, validation HTML et Tailwind, page de confirmation                                       |
 | Anis ABDAT               | **Page Le restaurant** : histoire, équipe, galerie avec modale<br>**Page Contact / FAQ** : accordéon, formulaire de contact        |
 
+## Notions du cours utilisées
+
+| Notion                                                                                | Où                                   |
+| ------------------------------------------------------------------------------------- | ------------------------------------ |
+| `@theme`, `@custom-variant`, `@layer base`, `@layer components`, `@utility`, `@apply` | `src/main.css`                       |
+| Mode sombre (`dark:`, `localStorage`, préférence système)                             | `js/theme.js`, toutes les pages      |
+| Header `sticky`, `backdrop-blur`, menu burger en `<details>` + `group-open:`          | Toutes les pages                     |
+| Flexbox, Grid, `col-span`                                                             | Accueil                              |
+| Responsive mobile-first, `max-md:`                                                    | Accueil                              |
+| Container queries (`@container`, `@xl:`)                                              | Accueil, burgers signature           |
+| `hover:`, `focus-visible:`, `active:`, `group-hover:`, `has-*`                        | Accueil                              |
+| `before:`, `after:`, `first:`, `last:`, `divide-y`                                    | Accueil (avis, cartes)               |
+| `absolute`, `relative`, `fixed`, `z-*`                                                | Accueil (badges, bouton fixe mobile) |
+| `motion-reduce:`, `motion-safe:`                                                      | Boutons et cartes                    |
+| `aria-current`, `sr-only`, lien d'évitement                                           | Toutes les pages                     |
+
 ## Améliorations envisageables
 
 _À compléter en fin de projet._
