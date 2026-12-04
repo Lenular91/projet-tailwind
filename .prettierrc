@@ -1,4 +1,7 @@
 {
   "plugins": ["prettier-plugin-tailwindcss"],
-  "tailwindStylesheet": "./src/main.css"
+  "tailwindStylesheet": "./src/main.css",
+  "printWidth": 120,
+  "htmlWhitespaceSensitivity": "ignore",
+  "bracketSameLine": true
 }

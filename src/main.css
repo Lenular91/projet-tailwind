@@ -60,7 +60,7 @@
 
 /* base commune des boutons */
 @utility btn {
-  @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-semibold transition duration-300 focus-ring active:scale-95 disabled:cursor-not-allowed disabled:opacity-50 motion-reduce:transition-none;
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-semibold focus-ring transition duration-300 active:scale-95 disabled:cursor-not-allowed disabled:opacity-50 motion-reduce:transition-none;
 }
 
 /* composants réutilisés sur toutes les pages */
@@ -92,7 +92,7 @@
 
   /* liens du menu, soulignés au survol et sur la page active */
   .nav-link {
-    @apply relative rounded text-sm font-medium text-stone-700 transition-colors focus-ring hover:text-wine after:absolute after:-bottom-1 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:bg-current after:transition-transform hover:after:scale-x-100 aria-[current=page]:text-wine aria-[current=page]:after:scale-x-100 motion-reduce:after:transition-none dark:text-stone-300 dark:hover:text-gold dark:aria-[current=page]:text-gold;
+    @apply relative rounded text-sm font-medium text-stone-700 focus-ring transition-colors after:absolute after:-bottom-1 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:bg-current after:transition-transform hover:text-wine hover:after:scale-x-100 aria-[current=page]:text-wine aria-[current=page]:after:scale-x-100 motion-reduce:after:transition-none dark:text-stone-300 dark:hover:text-gold dark:aria-[current=page]:text-gold;
   }
 
   /* formulaires */
@@ -101,7 +101,7 @@
   }
 
   .input {
-    @apply w-full rounded-xl border border-stone-300 bg-white px-4 py-3 text-sm text-stone-900 placeholder:text-stone-500 focus-ring focus:border-wine user-invalid:border-red-600 user-valid:border-green-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-100 dark:placeholder:text-stone-400 dark:focus:border-gold;
+    @apply w-full rounded-xl border border-stone-300 bg-white px-4 py-3 text-sm text-stone-900 focus-ring placeholder:text-stone-500 user-valid:border-green-600 user-invalid:border-red-600 focus:border-wine dark:border-stone-700 dark:bg-stone-900 dark:text-stone-100 dark:placeholder:text-stone-400 dark:focus:border-gold;
   }
 
   /* message d'erreur caché, s'affiche si le champ (avec la classe peer) est invalide */
@@ -109,9 +109,8 @@
     @apply mt-1 hidden text-sm text-red-700 peer-user-invalid:block dark:text-red-400;
   }
 
-    /* liens du menu mobile */
+  /* liens du menu mobile */
   .mobile-link {
-    @apply block rounded py-3 font-medium text-stone-700 transition-colors focus-ring hover:text-wine aria-[current=page]:font-semibold aria-[current=page]:text-wine dark:text-stone-300 dark:hover:text-gold dark:aria-[current=page]:text-gold;
+    @apply block rounded py-3 font-medium text-stone-700 focus-ring transition-colors hover:text-wine aria-[current=page]:font-semibold aria-[current=page]:text-wine dark:text-stone-300 dark:hover:text-gold dark:aria-[current=page]:text-gold;
   }
 }
-
