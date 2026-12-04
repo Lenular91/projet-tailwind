@@ -8,7 +8,10 @@
       href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap"
       rel="stylesheet" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Projet Tailwind</title>
+    <title>Accueil | Nom du restaurant</title>
+    <meta
+      name="description"
+      content="Burgers faits maison au cœur de Paris : viande hachée chaque matin, pain du boulanger, frites coupées sur place. Réservation en ligne." />
     <link href="./dist/style.css" rel="stylesheet" />
     <script src="./js/theme.js"></script>
   </head>
@@ -310,7 +313,31 @@
           </div>
         </div>
       </section>
+
+      <!-- appel à réserver -->
+      <section class="bg-wine text-white">
+        <div class="container-page flex flex-col gap-8 py-16 md:flex-row md:items-center md:justify-between">
+          <div>
+            <h2 class="text-3xl font-bold md:text-4xl">Une table pour ce soir ?</h2>
+            <p class="mt-3 max-w-md text-white/80">
+              Réservez en ligne en deux minutes, ou appelez-nous pendant les heures d'ouverture.
+            </p>
+          </div>
+          <div class="flex flex-col gap-3 sm:flex-row">
+            <!-- btn tout seul car btn-primary serait bordeaux sur fond bordeaux -->
+            <a href="reservation.html" class="btn bg-white text-wine hover:bg-cream">Réserver une table</a>
+            <a href="tel:+33142000000" class="btn border-2 border-white/60 text-white hover:border-white">
+              01 42 00 00 00
+            </a>
+          </div>
+        </div>
+      </section>
     </main>
+
+    <!-- bouton réserver toujours visible sur mobile (accueil seulement) -->
+    <a href="reservation.html" class="btn-primary fixed inset-x-4 bottom-4 z-40 shadow-xl md:hidden">
+      Réserver une table
+    </a>
 
     <footer class="bg-stone-900 text-sm text-stone-400 dark:border-t dark:border-stone-800 dark:bg-black">
       <div class="container-page grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
@@ -369,7 +396,8 @@
 
       <!-- bas du footer -->
       <div class="border-t border-stone-800">
-        <div class="container-page flex flex-col gap-3 py-6 sm:flex-row sm:items-center sm:justify-between">
+        <div
+          class="container-page flex flex-col gap-3 py-6 max-md:pb-24 sm:flex-row sm:items-center sm:justify-between">
           <p>© 2026 Nom du restaurant. Projet étudiant ESGI.</p>
           <ul class="flex gap-6">
             <li><a href="#" class="footer-link">Instagram</a></li>
