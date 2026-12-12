@@ -38,22 +38,10 @@ validation des formulaires fonctionnent sans script.
 <img src="docs/images/carte.png" alt="La carte avec les onglets par catégorie et les filtres" width="900">
 </div>
 
-<div align="center">
-<img src="docs/images/restaurant.png" alt="La page Le restaurant" width="900">
-</div>
-
-<div align="center">
-<img src="docs/images/contact.png" alt="La page Contact avec le formulaire" width="900">
-</div>
-
 ## Thème sombre et mobile
 
 Le site suit le thème de l'appareil, et un bouton dans le header permet de
 changer de thème. Le choix est mémorisé.
-
-<div align="center">
-<img src="docs/images/accueil-sombre.png" alt="Page d'accueil en thème sombre" width="900">
-</div>
 
 <div align="center">
 <img src="docs/images/accueil-mobile.png" alt="Page d'accueil sur mobile, en thème clair et en thème sombre" width="500">
