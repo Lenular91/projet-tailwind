@@ -11,6 +11,8 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-thème_uniquement-f7df1e)
 ![ESGI](https://img.shields.io/badge/ESGI-projet_de_groupe-7a1f2b)
 
+<img src="docs/images/accueil.png" alt="Page d'accueil du Pâté de crabe" width="900">
+
 </div>
 
 Projet de groupe réalisé dans le cadre du cours **Tailwind CSS v4** à l'ESGI.
@@ -31,6 +33,31 @@ validation des formulaires fonctionnent sans script.
 | **Le restaurant** (`restaurant.html`) | Histoire, chiffres clés et galerie photo qui s'agrandit au clic.                                          |
 | **Contact / FAQ** (`contact.html`)    | Coordonnées, formulaire de contact avec validation, plan d'accès et questions fréquentes.                 |
 | **Réservation** (`reservation.html`)  | Formulaire de réservation et page de confirmation. _En cours._                                            |
+
+<div align="center">
+<img src="docs/images/carte.png" alt="La carte avec les onglets par catégorie et les filtres" width="900">
+</div>
+
+<div align="center">
+<img src="docs/images/restaurant.png" alt="La page Le restaurant" width="900">
+</div>
+
+<div align="center">
+<img src="docs/images/contact.png" alt="La page Contact avec le formulaire" width="900">
+</div>
+
+## Thème sombre et mobile
+
+Le site suit le thème de l'appareil, et un bouton dans le header permet de
+changer de thème. Le choix est mémorisé.
+
+<div align="center">
+<img src="docs/images/accueil-sombre.png" alt="Page d'accueil en thème sombre" width="900">
+</div>
+
+<div align="center">
+<img src="docs/images/accueil-mobile.png" alt="Page d'accueil sur mobile, en thème clair et en thème sombre" width="500">
+</div>
 
 ## Installation
 
@@ -61,6 +88,7 @@ pendant le développement : le CSS est régénéré à chaque modification.
 ├── contact.html        Contact / FAQ
 ├── reservation.html    Réservation (en cours)
 ├── assets/             Logo, favicon et images du site (img/)
+├── docs/images/        Captures d'écran du README
 ├── js/theme.js         Bouton de thème clair / sombre
 ├── src/main.css        Thème, styles de base, composants et utilitaires
 └── dist/               CSS généré (non versionné)
