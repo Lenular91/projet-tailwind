@@ -242,7 +242,7 @@
               </p>
 
               <div>
-                <label for="nom" class="block text-sm font-semibold text-stone-900 dark:text-white">
+                <label for="nom" class="label">
                   Nom
                   <span aria-hidden="true" class="text-wine dark:text-gold">*</span>
                 </label>
@@ -254,14 +254,12 @@
                   minlength="2"
                   autocomplete="name"
                   aria-describedby="nom-erreur"
-                  class="peer mt-2 block w-full rounded-lg border border-stone-300 bg-white px-4 py-3 text-stone-900 focus-ring user-invalid:border-red-600 focus:border-wine dark:border-stone-700 dark:bg-stone-950 dark:text-white dark:user-invalid:border-red-400 dark:focus:border-gold" />
-                <p id="nom-erreur" class="mt-1.5 hidden text-sm text-red-700 peer-user-invalid:block dark:text-red-400">
-                  Indiquez votre nom (2 caractères minimum).
-                </p>
+                  class="peer input" />
+                <p id="nom-erreur" class="field-error">Indiquez votre nom (2 caractères minimum).</p>
               </div>
 
               <div>
-                <label for="email" class="block text-sm font-semibold text-stone-900 dark:text-white">
+                <label for="email" class="label">
                   E-mail
                   <span aria-hidden="true" class="text-wine dark:text-gold">*</span>
                 </label>
@@ -272,16 +270,12 @@
                   required
                   autocomplete="email"
                   aria-describedby="email-erreur"
-                  class="peer mt-2 block w-full rounded-lg border border-stone-300 bg-white px-4 py-3 text-stone-900 focus-ring user-invalid:border-red-600 focus:border-wine dark:border-stone-700 dark:bg-stone-950 dark:text-white dark:user-invalid:border-red-400 dark:focus:border-gold" />
-                <p
-                  id="email-erreur"
-                  class="mt-1.5 hidden text-sm text-red-700 peer-user-invalid:block dark:text-red-400">
-                  Indiquez une adresse e-mail valide (nom@exemple.fr).
-                </p>
+                  class="peer input" />
+                <p id="email-erreur" class="field-error">Indiquez une adresse e-mail valide (nom@exemple.fr).</p>
               </div>
 
               <div>
-                <label for="tel" class="block text-sm font-semibold text-stone-900 dark:text-white">
+                <label for="tel" class="label">
                   Téléphone
                   <span class="font-normal text-stone-600 dark:text-stone-400">(facultatif)</span>
                 </label>
@@ -292,38 +286,27 @@
                   autocomplete="tel"
                   pattern="^(?:(?:\+|00)33|0)\s?[1-9](?:[\s.\-]?\d{2}){4}$"
                   aria-describedby="tel-erreur"
-                  class="peer mt-2 block w-full rounded-lg border border-stone-300 bg-white px-4 py-3 text-stone-900 focus-ring user-invalid:border-red-600 focus:border-wine dark:border-stone-700 dark:bg-stone-950 dark:text-white dark:user-invalid:border-red-400 dark:focus:border-gold" />
-                <p id="tel-erreur" class="mt-1.5 hidden text-sm text-red-700 peer-user-invalid:block dark:text-red-400">
-                  Format attendu : 01 42 00 00 00.
-                </p>
+                  class="peer input" />
+                <p id="tel-erreur" class="field-error">Format attendu : 01 42 00 00 00.</p>
               </div>
 
               <div>
-                <label for="sujet" class="block text-sm font-semibold text-stone-900 dark:text-white">
+                <label for="sujet" class="label">
                   Sujet
                   <span aria-hidden="true" class="text-wine dark:text-gold">*</span>
                 </label>
-                <select
-                  id="sujet"
-                  name="sujet"
-                  required
-                  aria-describedby="sujet-erreur"
-                  class="peer mt-2 block w-full rounded-lg border border-stone-300 bg-white px-4 py-3 text-stone-900 focus-ring user-invalid:border-red-600 focus:border-wine dark:border-stone-700 dark:bg-stone-950 dark:text-white dark:user-invalid:border-red-400 dark:focus:border-gold">
+                <select id="sujet" name="sujet" required aria-describedby="sujet-erreur" class="peer input">
                   <option value="" disabled selected>Choisir un sujet</option>
                   <option>Question générale</option>
                   <option>Allergies et régimes</option>
                   <option>Groupe ou événement privé</option>
                   <option>Autre</option>
                 </select>
-                <p
-                  id="sujet-erreur"
-                  class="mt-1.5 hidden text-sm text-red-700 peer-user-invalid:block dark:text-red-400">
-                  Choisissez un sujet.
-                </p>
+                <p id="sujet-erreur" class="field-error">Choisissez un sujet.</p>
               </div>
 
               <div class="sm:col-span-2">
-                <label for="message" class="block text-sm font-semibold text-stone-900 dark:text-white">
+                <label for="message" class="label">
                   Message
                   <span aria-hidden="true" class="text-wine dark:text-gold">*</span>
                 </label>
@@ -334,12 +317,8 @@
                   required
                   minlength="10"
                   aria-describedby="message-erreur"
-                  class="peer mt-2 block w-full rounded-lg border border-stone-300 bg-white px-4 py-3 text-stone-900 focus-ring user-invalid:border-red-600 focus:border-wine dark:border-stone-700 dark:bg-stone-950 dark:text-white dark:user-invalid:border-red-400 dark:focus:border-gold"></textarea>
-                <p
-                  id="message-erreur"
-                  class="mt-1.5 hidden text-sm text-red-700 peer-user-invalid:block dark:text-red-400">
-                  Écrivez au moins 10 caractères.
-                </p>
+                  class="peer input"></textarea>
+                <p id="message-erreur" class="field-error">Écrivez au moins 10 caractères.</p>
               </div>
 
               <div class="group sm:col-span-2">
@@ -389,7 +368,7 @@
             class="divide-y divide-stone-200 border-y border-stone-200 lg:col-span-2 dark:divide-stone-800 dark:border-stone-800">
             <details name="faq" class="group py-5">
               <summary
-                class="flex cursor-pointer list-none items-center justify-between gap-4 rounded text-lg font-semibold text-stone-900 focus-ring hover:text-wine dark:text-white dark:hover:text-gold [&::-webkit-details-marker]:hidden">
+                class="flex cursor-pointer items-center justify-between gap-4 rounded text-lg font-semibold text-stone-900 focus-ring hover:text-wine dark:text-white dark:hover:text-gold">
                 <span>Peut-on réserver pour un groupe ?</span>
                 <svg
                   class="size-5 shrink-0 text-wine transition-transform duration-300 group-open:rotate-180 motion-reduce:transition-none dark:text-gold"
@@ -408,7 +387,7 @@
             </details>
             <details name="faq" class="group py-5">
               <summary
-                class="flex cursor-pointer list-none items-center justify-between gap-4 rounded text-lg font-semibold text-stone-900 focus-ring hover:text-wine dark:text-white dark:hover:text-gold [&::-webkit-details-marker]:hidden">
+                class="flex cursor-pointer items-center justify-between gap-4 rounded text-lg font-semibold text-stone-900 focus-ring hover:text-wine dark:text-white dark:hover:text-gold">
                 <span>Comment annuler ou modifier ma réservation ?</span>
                 <svg
                   class="size-5 shrink-0 text-wine transition-transform duration-300 group-open:rotate-180 motion-reduce:transition-none dark:text-gold"
@@ -427,7 +406,7 @@
             </details>
             <details name="faq" class="group py-5">
               <summary
-                class="flex cursor-pointer list-none items-center justify-between gap-4 rounded text-lg font-semibold text-stone-900 focus-ring hover:text-wine dark:text-white dark:hover:text-gold [&::-webkit-details-marker]:hidden">
+                class="flex cursor-pointer items-center justify-between gap-4 rounded text-lg font-semibold text-stone-900 focus-ring hover:text-wine dark:text-white dark:hover:text-gold">
                 <span>Avez-vous des options végétariennes ou sans gluten ?</span>
                 <svg
                   class="size-5 shrink-0 text-wine transition-transform duration-300 group-open:rotate-180 motion-reduce:transition-none dark:text-gold"
@@ -446,7 +425,7 @@
             </details>
             <details name="faq" class="group py-5">
               <summary
-                class="flex cursor-pointer list-none items-center justify-between gap-4 rounded text-lg font-semibold text-stone-900 focus-ring hover:text-wine dark:text-white dark:hover:text-gold [&::-webkit-details-marker]:hidden">
+                class="flex cursor-pointer items-center justify-between gap-4 rounded text-lg font-semibold text-stone-900 focus-ring hover:text-wine dark:text-white dark:hover:text-gold">
                 <span>Le restaurant est-il accessible aux personnes à mobilité réduite ?</span>
                 <svg
                   class="size-5 shrink-0 text-wine transition-transform duration-300 group-open:rotate-180 motion-reduce:transition-none dark:text-gold"
@@ -465,7 +444,7 @@
             </details>
             <details name="faq" class="group py-5">
               <summary
-                class="flex cursor-pointer list-none items-center justify-between gap-4 rounded text-lg font-semibold text-stone-900 focus-ring hover:text-wine dark:text-white dark:hover:text-gold [&::-webkit-details-marker]:hidden">
+                class="flex cursor-pointer items-center justify-between gap-4 rounded text-lg font-semibold text-stone-900 focus-ring hover:text-wine dark:text-white dark:hover:text-gold">
                 <span>Acceptez-vous les chiens ?</span>
                 <svg
                   class="size-5 shrink-0 text-wine transition-transform duration-300 group-open:rotate-180 motion-reduce:transition-none dark:text-gold"
