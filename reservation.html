@@ -204,6 +204,159 @@
               </div>
             </fieldset>
 
+            <!-- 2. la table -->
+            <fieldset class="grid gap-6 sm:grid-cols-2">
+              <legend class="mb-6 font-display text-2xl font-bold text-stone-900 dark:text-white">Votre table</legend>
+
+              <div>
+                <label for="date" class="label">Date *</label>
+                <!-- min écrit en dur : sans JS on ne peut pas mettre "aujourd'hui" -->
+                <input
+                  id="date"
+                  name="date"
+                  type="date"
+                  required
+                  min="2026-12-15"
+                  max="2027-06-30"
+                  aria-describedby="date-aide date-erreur"
+                  class="peer input" />
+                <p id="date-aide" class="mt-1 text-sm text-stone-600 peer-user-invalid:hidden dark:text-stone-400">
+                  Fermé le lundi.
+                </p>
+                <p id="date-erreur" class="field-error">
+                  Choisissez une date entre le 15 décembre 2026 et le 30 juin 2027.
+                </p>
+              </div>
+
+              <div>
+                <label for="personnes" class="label">Nombre de personnes *</label>
+                <select id="personnes" name="personnes" required aria-describedby="personnes-erreur" class="peer input">
+                  <option value="" disabled selected>Choisir</option>
+                  <option>1</option>
+                  <option>2</option>
+                  <option>3</option>
+                  <option>4</option>
+                  <option>5</option>
+                  <option>6</option>
+                  <option>7</option>
+                  <option>8</option>
+                  <option>9</option>
+                  <option>10</option>
+                  <option>11</option>
+                  <option>12</option>
+                </select>
+                <p id="personnes-erreur" class="field-error">Choisissez le nombre de personnes.</p>
+              </div>
+
+              <!-- créneaux : un seul choix possible, les créneaux complets sont en disabled -->
+              <fieldset class="group sm:col-span-2">
+                <legend class="label">Heure *</legend>
+                <div class="space-y-4">
+                  <div>
+                    <p class="mb-2 text-sm text-stone-600 dark:text-stone-400">Midi</p>
+                    <div class="grid grid-cols-3 gap-2 sm:grid-cols-6">
+                      <label class="choice-pill">
+                        <input type="radio" name="heure" value="12:00" class="sr-only" required />
+                        12h00
+                      </label>
+                      <label class="choice-pill">
+                        <input type="radio" name="heure" value="12:30" class="sr-only" />
+                        12h30
+                      </label>
+                      <label class="choice-pill">
+                        <input type="radio" name="heure" value="13:00" class="sr-only" disabled />
+                        13h00
+                        <span class="sr-only">(complet)</span>
+                      </label>
+                      <label class="choice-pill">
+                        <input type="radio" name="heure" value="13:30" class="sr-only" />
+                        13h30
+                      </label>
+                    </div>
+                  </div>
+                  <div>
+                    <p class="mb-2 text-sm text-stone-600 dark:text-stone-400">Soir</p>
+                    <div class="grid grid-cols-3 gap-2 sm:grid-cols-6">
+                      <label class="choice-pill">
+                        <input type="radio" name="heure" value="19:00" class="sr-only" />
+                        19h00
+                      </label>
+                      <label class="choice-pill">
+                        <input type="radio" name="heure" value="19:30" class="sr-only" />
+                        19h30
+                      </label>
+                      <label class="choice-pill">
+                        <input type="radio" name="heure" value="20:00" class="sr-only" disabled />
+                        20h00
+                        <span class="sr-only">(complet)</span>
+                      </label>
+                      <label class="choice-pill">
+                        <input type="radio" name="heure" value="20:30" class="sr-only" />
+                        20h30
+                      </label>
+                      <label class="choice-pill">
+                        <input type="radio" name="heure" value="21:00" class="sr-only" />
+                        21h00
+                      </label>
+                      <label class="choice-pill">
+                        <input type="radio" name="heure" value="21:30" class="sr-only" />
+                        21h30
+                      </label>
+                    </div>
+                  </div>
+                </div>
+                <p class="mt-2 text-sm text-stone-600 dark:text-stone-400">Les créneaux barrés sont complets.</p>
+                <p class="mt-1 hidden text-sm text-red-700 group-has-[:user-invalid]:block dark:text-red-400">
+                  Choisissez un créneau.
+                </p>
+              </fieldset>
+
+              <!-- emplacement : la carte cochée change de couleur avec has-[:checked] -->
+              <fieldset class="sm:col-span-2">
+                <legend class="label">Emplacement</legend>
+                <div class="grid gap-3 sm:grid-cols-3">
+                  <label class="choice-card">
+                    <input
+                      type="radio"
+                      name="emplacement"
+                      value="sans-preference"
+                      class="mt-1 size-4 shrink-0 accent-wine dark:accent-gold"
+                      checked />
+                    <span>
+                      <span class="block font-semibold text-stone-900 dark:text-white">Pas de préférence</span>
+                      <span class="mt-1 block text-sm text-stone-600 dark:text-stone-400">On vous place au mieux.</span>
+                    </span>
+                  </label>
+                  <label class="choice-card">
+                    <input
+                      type="radio"
+                      name="emplacement"
+                      value="salle"
+                      class="mt-1 size-4 shrink-0 accent-wine dark:accent-gold" />
+                    <span>
+                      <span class="block font-semibold text-stone-900 dark:text-white">En salle</span>
+                      <span class="mt-1 block text-sm text-stone-600 dark:text-stone-400">
+                        Près de la cuisine ouverte.
+                      </span>
+                    </span>
+                  </label>
+                  <label class="choice-card">
+                    <input
+                      type="radio"
+                      name="emplacement"
+                      value="terrasse"
+                      class="mt-1 size-4 shrink-0 accent-wine dark:accent-gold" />
+                    <span>
+                      <span class="block font-semibold text-stone-900 dark:text-white">En terrasse</span>
+                      <span class="mt-1 block text-sm text-stone-600 dark:text-stone-400">
+                        Chauffée l'hiver, chiens acceptés.
+                      </span>
+                    </span>
+                  </label>
+                </div>
+              </fieldset>
+            </fieldset>
+
             <!-- la suite du formulaire arrive aux étapes suivantes -->
           </form>
 
