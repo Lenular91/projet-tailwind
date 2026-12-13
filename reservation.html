@@ -357,7 +357,94 @@
               </fieldset>
             </fieldset>
 
-            <!-- la suite du formulaire arrive aux étapes suivantes -->
+            <!-- 3. précisions -->
+            <fieldset class="space-y-6">
+              <legend class="mb-6 font-display text-2xl font-bold text-stone-900 dark:text-white">Précisions</legend>
+
+              <!-- cases à cocher cachées : le span juste après change avec peer-checked -->
+              <fieldset>
+                <legend class="label">Allergies ou besoins particuliers</legend>
+                <div class="flex flex-wrap gap-2">
+                  <label>
+                    <input type="checkbox" name="allergies" value="gluten" class="peer sr-only" />
+                    <span
+                      class="inline-flex cursor-pointer rounded-full border-2 border-stone-300 px-4 py-2 text-sm font-medium text-stone-700 transition-colors peer-checked:border-olive peer-checked:bg-olive peer-checked:text-white peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-gold hover:border-olive dark:border-stone-700 dark:text-stone-300 dark:peer-checked:border-gold dark:peer-checked:bg-gold dark:peer-checked:text-stone-950">
+                      Gluten
+                    </span>
+                  </label>
+                  <label>
+                    <input type="checkbox" name="allergies" value="lactose" class="peer sr-only" />
+                    <span
+                      class="inline-flex cursor-pointer rounded-full border-2 border-stone-300 px-4 py-2 text-sm font-medium text-stone-700 transition-colors peer-checked:border-olive peer-checked:bg-olive peer-checked:text-white peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-gold hover:border-olive dark:border-stone-700 dark:text-stone-300 dark:peer-checked:border-gold dark:peer-checked:bg-gold dark:peer-checked:text-stone-950">
+                      Lactose
+                    </span>
+                  </label>
+                  <label>
+                    <input type="checkbox" name="allergies" value="fruits-a-coque" class="peer sr-only" />
+                    <span
+                      class="inline-flex cursor-pointer rounded-full border-2 border-stone-300 px-4 py-2 text-sm font-medium text-stone-700 transition-colors peer-checked:border-olive peer-checked:bg-olive peer-checked:text-white peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-gold hover:border-olive dark:border-stone-700 dark:text-stone-300 dark:peer-checked:border-gold dark:peer-checked:bg-gold dark:peer-checked:text-stone-950">
+                      Fruits à coque
+                    </span>
+                  </label>
+                  <label>
+                    <input type="checkbox" name="allergies" value="vegetarien" class="peer sr-only" />
+                    <span
+                      class="inline-flex cursor-pointer rounded-full border-2 border-stone-300 px-4 py-2 text-sm font-medium text-stone-700 transition-colors peer-checked:border-olive peer-checked:bg-olive peer-checked:text-white peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-gold hover:border-olive dark:border-stone-700 dark:text-stone-300 dark:peer-checked:border-gold dark:peer-checked:bg-gold dark:peer-checked:text-stone-950">
+                      Végétarien
+                    </span>
+                  </label>
+                  <label>
+                    <input type="checkbox" name="allergies" value="chaise-bebe" class="peer sr-only" />
+                    <span
+                      class="inline-flex cursor-pointer rounded-full border-2 border-stone-300 px-4 py-2 text-sm font-medium text-stone-700 transition-colors peer-checked:border-olive peer-checked:bg-olive peer-checked:text-white peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-gold hover:border-olive dark:border-stone-700 dark:text-stone-300 dark:peer-checked:border-gold dark:peer-checked:bg-gold dark:peer-checked:text-stone-950">
+                      Chaise bébé
+                    </span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div>
+                <label for="message" class="label">
+                  Message
+                  <span class="font-normal text-stone-600 dark:text-stone-400">(facultatif)</span>
+                </label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  maxlength="300"
+                  placeholder="Anniversaire, poussette, table au calme…"
+                  class="input"></textarea>
+                <p class="mt-1 text-sm text-stone-600 dark:text-stone-400">300 caractères maximum.</p>
+              </div>
+
+              <!-- consentement : le message d'erreur s'affiche si la case n'est pas cochée à l'envoi -->
+              <div class="group">
+                <div class="flex items-start gap-3">
+                  <input
+                    id="consentement"
+                    name="consentement"
+                    type="checkbox"
+                    required
+                    aria-describedby="consentement-erreur"
+                    class="mt-1 size-5 shrink-0 accent-wine focus-ring dark:accent-gold" />
+                  <label for="consentement" class="text-sm text-stone-700 dark:text-stone-300">
+                    J'accepte que mes informations servent uniquement à gérer ma réservation. *
+                  </label>
+                </div>
+                <p
+                  id="consentement-erreur"
+                  class="mt-1 hidden text-sm text-red-700 group-has-[:user-invalid]:block dark:text-red-400">
+                  Cochez la case pour envoyer votre réservation.
+                </p>
+              </div>
+            </fieldset>
+
+            <div
+              class="flex flex-col gap-4 border-t border-stone-200 pt-8 sm:flex-row sm:items-center sm:justify-between dark:border-stone-800">
+              <p class="text-sm text-stone-600 dark:text-stone-400">Vous recevrez une confirmation par e-mail.</p>
+              <button type="submit" class="btn-primary">Confirmer la réservation</button>
+            </div>
           </form>
 
           <!-- infos à côté du formulaire -->
