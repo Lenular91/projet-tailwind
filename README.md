@@ -26,13 +26,13 @@ validation des formulaires fonctionnent sans script.
 
 ## Pages
 
-| Page                                  | Contenu                                                                                                   |
-| ------------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| **Accueil** (`index.html`)            | Présentation, points forts, burgers signature, avis clients, appel à réserver.                            |
-| **La carte** (`carte.html`)           | Burgers, accompagnements, desserts et boissons, avec onglets par catégorie et filtres végétarien / épicé. |
-| **Le restaurant** (`restaurant.html`) | Histoire, chiffres clés et galerie photo qui s'agrandit au clic.                                          |
-| **Contact / FAQ** (`contact.html`)    | Coordonnées, formulaire de contact avec validation, plan d'accès et questions fréquentes.                 |
-| **Réservation** (`reservation.html`)  | Formulaire de réservation et page de confirmation. _En cours._                                            |
+| Page                                  | Contenu                                                                                                                         |
+| ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| **Accueil** (`index.html`)            | Présentation, points forts, burgers signature, avis clients, appel à réserver.                                                  |
+| **La carte** (`carte.html`)           | Burgers, accompagnements, desserts et boissons, avec onglets par catégorie et filtres végétarien / épicé.                       |
+| **Le restaurant** (`restaurant.html`) | Histoire, chiffres clés et galerie photo qui s'agrandit au clic.                                                                |
+| **Contact / FAQ** (`contact.html`)    | Coordonnées, formulaire de contact avec validation, plan d'accès et questions fréquentes.                                       |
+| **Réservation** (`reservation.html`)  | Formulaire en trois parties (coordonnées, table, précisions) avec créneaux et emplacement à choisir, puis page de confirmation. |
 
 <div align="center">
 <img src="docs/images/carte.png" alt="La carte avec les onglets par catégorie et les filtres" width="900">
@@ -74,7 +74,8 @@ pendant le développement : le CSS est régénéré à chaque modification.
 ├── carte.html          La carte
 ├── restaurant.html     Le restaurant
 ├── contact.html        Contact / FAQ
-├── reservation.html    Réservation (en cours)
+├── reservation.html    Réservation
+├── confirmation.html   Confirmation après l'envoi de la réservation
 ├── assets/             Logo, favicon et images du site (img/)
 ├── docs/images/        Captures d'écran du README
 ├── js/theme.js         Bouton de thème clair / sombre
@@ -118,24 +119,24 @@ Une classe utilitaire ajoutée à côté d'un composant le surcharge, par exempl
 
 ## Notions du cours utilisées
 
-| Notion                                                                                  | Où                                               |
-| --------------------------------------------------------------------------------------- | ------------------------------------------------ |
-| `@theme`, `@custom-variant`, `@layer base`, `@layer components`, `@utility`, `@apply`   | `src/main.css`                                   |
-| Mode sombre : `dark:`, préférence système, choix mémorisé (`localStorage`)              | Toutes les pages                                 |
-| Header `sticky` avec `backdrop-blur`, menu mobile en `<details>` + `group-open:`        | Toutes les pages                                 |
-| Flexbox, Grid, `col-span`, `row-span`, `auto-rows`                                      | Accueil, Le restaurant (galerie)                 |
-| Responsive mobile-first, `max-md:`                                                      | Toutes les pages                                 |
-| Container queries (`@container`, `@xl:`)                                                | Accueil (burgers signature)                      |
-| `hover:`, `focus-visible:`, `active:`, `disabled:`                                      | Boutons, liens, cartes                           |
-| `group-hover:`, `group-has-*`, groupes nommés (`group/menu`)                            | Accueil, La carte (onglets et filtres)           |
-| `peer`, `has-[:checked]`, `peer-target:`                                                | La carte, Contact                                |
-| `before:`, `after:`, `first:`, `last:`, `divide-y`                                      | Accueil (avis, cartes cliquables), Contact (FAQ) |
-| `absolute`, `relative`, `fixed`, `z-*`, `overflow-hidden`                               | Badges, bouton « Réserver » fixe sur mobile      |
-| Galerie en `popover` natif, `backdrop:`, `starting:`                                    | Le restaurant                                    |
-| Validation de formulaire : `required`, `pattern`, `user-invalid:`, `peer-user-invalid:` | Contact                                          |
-| FAQ en accordéon avec `<details name>` (une seule question ouverte)                     | Contact                                          |
-| `motion-reduce:`, `motion-safe:`                                                        | Animations des boutons et des cartes             |
-| `aria-current`, `sr-only`, `aria-describedby`, lien « Aller au contenu »                | Toutes les pages                                 |
+| Notion                                                                                                 | Où                                                                |
+| ------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------- |
+| `@theme`, `@custom-variant`, `@layer base`, `@layer components`, `@utility`, `@apply`                  | `src/main.css`                                                    |
+| Mode sombre : `dark:`, préférence système, choix mémorisé (`localStorage`)                             | Toutes les pages                                                  |
+| Header `sticky` avec `backdrop-blur`, menu mobile en `<details>` + `group-open:`                       | Toutes les pages                                                  |
+| Flexbox, Grid, `col-span`, `row-span`, `auto-rows`                                                     | Accueil, Le restaurant (galerie)                                  |
+| Responsive mobile-first, `max-md:`                                                                     | Toutes les pages                                                  |
+| Container queries (`@container`, `@xl:`)                                                               | Accueil (burgers signature)                                       |
+| `hover:`, `focus-visible:`, `active:`, `disabled`, `has-[:disabled]`                                   | Boutons, liens, cartes, créneaux complets (Réservation)           |
+| `group-hover:`, `group-has-*`, groupes nommés (`group/menu`)                                           | Accueil, La carte (onglets et filtres)                            |
+| `peer`, `peer-checked:`, `has-[:checked]`, `peer-target:`                                              | La carte, Réservation (créneaux, emplacement, allergies), Contact |
+| `before:`, `after:`, `first:`, `last:`, `divide-y`                                                     | Accueil (avis, cartes cliquables), Contact (FAQ)                  |
+| `absolute`, `relative`, `fixed`, `z-*`, `overflow-hidden`                                              | Badges, bouton « Réserver » fixe sur mobile                       |
+| Galerie en `popover` natif, `backdrop:`, `starting:`                                                   | Le restaurant                                                     |
+| Validation de formulaire : `required`, `pattern`, `min` / `max`, `user-invalid:`, `peer-user-invalid:` | Réservation, Contact                                              |
+| FAQ en accordéon avec `<details name>` (une seule question ouverte)                                    | Contact                                                           |
+| `motion-reduce:`, `motion-safe:`                                                                       | Animations des boutons et des cartes                              |
+| `aria-current`, `sr-only`, `aria-describedby`, lien « Aller au contenu »                               | Toutes les pages                                                  |
 
 ## Organisation Git
 

@@ -113,4 +113,14 @@
   .mobile-link {
     @apply block rounded py-3 font-medium text-stone-700 focus-ring transition-colors hover:text-wine aria-[current=page]:font-semibold aria-[current=page]:text-wine dark:text-stone-300 dark:hover:text-gold dark:aria-[current=page]:text-gold;
   }
+
+  /* choix en pastille (créneaux horaires) : le radio est caché dans le label */
+  .choice-pill {
+    @apply flex cursor-pointer items-center justify-center rounded-full border-2 border-stone-300 px-3 py-2 text-sm font-semibold text-stone-700 transition-colors hover:border-wine hover:text-wine has-[:checked]:border-wine has-[:checked]:bg-wine has-[:checked]:text-white has-[:disabled]:cursor-not-allowed has-[:disabled]:border-dashed has-[:disabled]:text-stone-400 has-[:disabled]:line-through has-[:disabled]:hover:border-stone-300 has-[:disabled]:hover:text-stone-400 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-gold dark:border-stone-700 dark:text-stone-300 dark:hover:border-gold dark:hover:text-gold dark:has-[:checked]:border-gold dark:has-[:checked]:bg-gold dark:has-[:checked]:text-stone-950 dark:has-[:disabled]:text-stone-600 dark:has-[:disabled]:hover:border-stone-700 dark:has-[:disabled]:hover:text-stone-600;
+  }
+
+  /* choix en carte (salle / terrasse) : la carte change quand le radio est coché */
+  .choice-card {
+    @apply flex cursor-pointer gap-3 rounded-2xl border-2 border-stone-300 p-4 transition-colors hover:border-wine has-[:checked]:border-wine has-[:checked]:bg-wine/5 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-gold dark:border-stone-700 dark:hover:border-gold dark:has-[:checked]:border-gold dark:has-[:checked]:bg-gold/10;
+  }
 }
