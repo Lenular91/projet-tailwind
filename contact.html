@@ -8,10 +8,11 @@
       href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap"
       rel="stylesheet" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contact | Nom du restaurant</title>
+    <title>Contact | Le Pâté de crabe</title>
     <meta
       name="description"
       content="Une question, une allergie, un groupe à accueillir ? Contactez notre restaurant de burgers à Paris et consultez la FAQ." />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link href="./dist/style.css" rel="stylesheet" />
     <script src="./js/theme.js"></script>
   </head>
@@ -23,8 +24,37 @@
     <header
       class="sticky top-0 z-50 border-b border-stone-200 bg-cream/85 backdrop-blur-md dark:border-stone-800 dark:bg-stone-950/85">
       <div class="relative container-page flex items-center justify-between gap-4 py-3">
-        <a href="index.html" class="rounded font-display text-xl font-bold text-wine focus-ring dark:text-gold">
-          Nom du restaurant
+        <!-- logo : le crabe-burger change de couleur avec le thème (currentColor) -->
+        <a href="index.html" class="flex items-center gap-2.5 rounded text-wine focus-ring dark:text-gold">
+          <svg class="size-10 shrink-0" aria-hidden="true" viewBox="0 0 64 64" fill="currentColor">
+            <mask id="logo-header">
+              <rect width="64" height="64" fill="#fff" />
+              <g fill="#000">
+                <ellipse cx="25" cy="26" rx="1.6" ry="1" transform="rotate(-25 25 26)" />
+                <ellipse cx="32" cy="23" rx="1.6" ry="1" />
+                <ellipse cx="39" cy="26" rx="1.6" ry="1" transform="rotate(25 39 26)" />
+                <ellipse cx="29" cy="31" rx="1.6" ry="1" transform="rotate(-10 29 31)" />
+                <ellipse cx="36" cy="31" rx="1.6" ry="1" transform="rotate(10 36 31)" />
+                <path d="M7.5 23.5 L1 14 L7 15.5 Z M56.5 23.5 L63 14 L57 15.5 Z" />
+              </g>
+            </mask>
+            <g mask="url(#logo-header)">
+              <path
+                d="M27 20 L24.5 11 M37 20 L39.5 11 M13 34 L8 28 M51 34 L56 28"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                fill="none" />
+              <circle cx="24" cy="9.5" r="3" />
+              <circle cx="40" cy="9.5" r="3" />
+              <circle cx="7" cy="23" r="6" />
+              <circle cx="57" cy="23" r="6" />
+              <path d="M12 36 C12 25 21 18 32 18 C43 18 52 25 52 36 Z" />
+              <rect x="11" y="39" width="42" height="5" rx="2.5" />
+              <path d="M13 47 H51 V48 A5 5 0 0 1 46 53 H18 A5 5 0 0 1 13 48 Z" />
+            </g>
+          </svg>
+          <span class="font-display text-xl font-bold">Le Pâté de crabe</span>
         </a>
 
         <nav aria-label="Navigation principale" class="hidden md:block">
@@ -43,12 +73,25 @@
             aria-pressed="false"
             class="flex size-10 items-center justify-center rounded-full border border-stone-300 text-stone-700 focus-ring transition-colors hover:border-wine hover:text-wine dark:border-stone-700 dark:text-stone-300 dark:hover:border-gold dark:hover:text-gold">
             <span class="sr-only">Thème sombre</span>
-            <svg class="size-5 dark:hidden" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <svg
+              class="size-5 dark:hidden"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2">
               <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
             </svg>
-            <svg class="hidden size-5 dark:block" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <svg
+              class="hidden size-5 dark:block"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2">
               <circle cx="12" cy="12" r="4" />
-              <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+              <path
+                d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
             </svg>
           </button>
 
@@ -58,10 +101,22 @@
             <summary
               class="flex size-10 items-center justify-center rounded-full border border-stone-300 text-stone-700 focus-ring dark:border-stone-700 dark:text-stone-300">
               <span class="sr-only">Menu</span>
-              <svg class="size-5 group-open:hidden" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <svg
+                class="size-5 group-open:hidden"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2">
                 <path d="M4 6h16M4 12h16M4 18h16" />
               </svg>
-              <svg class="hidden size-5 group-open:block" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <svg
+                class="hidden size-5 group-open:block"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2">
                 <path d="M6 6l12 12M18 6L6 18" />
               </svg>
             </summary>
@@ -89,28 +144,48 @@
           Une question ? Écrivez-nous.
         </h1>
         <p class="mt-6 max-w-md text-lg leading-relaxed text-stone-600 dark:text-stone-400">
-          Allergies, groupe, événement privé : on vous répond sous 48 h. Pour une table, la réservation en ligne est plus rapide.
+          Allergies, groupe, événement privé : on vous répond sous 48 h. Pour une table, la réservation en ligne est
+          plus rapide.
         </p>
 
         <div class="mt-12 grid gap-12 lg:grid-cols-5">
           <!-- coordonnées -->
           <ul class="space-y-8 lg:col-span-2">
             <li class="flex gap-4">
-              <span class="flex size-10 shrink-0 items-center justify-center rounded-full bg-wine/10 text-wine dark:bg-gold/15 dark:text-gold">
-                <svg class="size-5" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <span
+                class="flex size-10 shrink-0 items-center justify-center rounded-full bg-wine/10 text-wine dark:bg-gold/15 dark:text-gold">
+                <svg
+                  class="size-5"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2">
                   <path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z" />
                   <circle cx="12" cy="10" r="2.5" />
                 </svg>
               </span>
               <div>
                 <h2 class="font-sans text-base font-semibold text-stone-900 dark:text-white">Adresse</h2>
-                <address class="mt-1 text-stone-600 not-italic dark:text-stone-400">12 rue de la République<br />75002 Paris</address>
+                <address class="mt-1 text-stone-600 not-italic dark:text-stone-400">
+                  12 rue de la République
+                  <br />
+                  75002 Paris
+                </address>
               </div>
             </li>
             <li class="flex gap-4">
-              <span class="flex size-10 shrink-0 items-center justify-center rounded-full bg-wine/10 text-wine dark:bg-gold/15 dark:text-gold">
-                <svg class="size-5" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" />
+              <span
+                class="flex size-10 shrink-0 items-center justify-center rounded-full bg-wine/10 text-wine dark:bg-gold/15 dark:text-gold">
+                <svg
+                  class="size-5"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2">
+                  <path
+                    d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" />
                 </svg>
               </span>
               <div>
@@ -120,8 +195,15 @@
               </div>
             </li>
             <li class="flex gap-4">
-              <span class="flex size-10 shrink-0 items-center justify-center rounded-full bg-wine/10 text-wine dark:bg-gold/15 dark:text-gold">
-                <svg class="size-5" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <span
+                class="flex size-10 shrink-0 items-center justify-center rounded-full bg-wine/10 text-wine dark:bg-gold/15 dark:text-gold">
+                <svg
+                  class="size-5"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2">
                   <circle cx="12" cy="12" r="9" />
                   <path d="M12 7v5l3 2" />
                 </svg>
@@ -130,7 +212,11 @@
                 <h2 class="font-sans text-base font-semibold text-stone-900 dark:text-white">Horaires</h2>
                 <dl class="mt-1 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-stone-600 dark:text-stone-400">
                   <dt>Mar – Ven</dt>
-                  <dd>12h – 14h30<br />19h – 22h30</dd>
+                  <dd>
+                    12h – 14h30
+                    <br />
+                    19h – 22h30
+                  </dd>
                   <dt>Sam – Dim</dt>
                   <dd>12h – 23h</dd>
                   <dt>Lundi</dt>
@@ -151,57 +237,130 @@
             <!-- GET + #confirmation : démo sans serveur, à remplacer par un vrai envoi -->
             <form action="#confirmation" method="get" class="grid gap-6 peer-target:hidden sm:grid-cols-2">
               <h2 class="text-2xl font-bold text-stone-900 sm:col-span-2 dark:text-white">Envoyer un message</h2>
-              <p class="-mt-3 text-sm text-stone-600 sm:col-span-2 dark:text-stone-400">Les champs marqués d'un * sont obligatoires.</p>
+              <p class="-mt-3 text-sm text-stone-600 sm:col-span-2 dark:text-stone-400">
+                Les champs marqués d'un * sont obligatoires.
+              </p>
 
               <div>
-                <label for="nom" class="block text-sm font-semibold text-stone-900 dark:text-white">Nom <span aria-hidden="true" class="text-wine dark:text-gold">*</span></label>
-                <input id="nom" name="nom" type="text" required minlength="2" autocomplete="name" aria-describedby="nom-erreur"
-                  class="peer mt-2 block w-full rounded-lg border border-stone-300 bg-white px-4 py-3 text-stone-900 focus-ring focus:border-wine user-invalid:border-red-600 dark:border-stone-700 dark:bg-stone-950 dark:text-white dark:focus:border-gold dark:user-invalid:border-red-400" />
-                <p id="nom-erreur" class="mt-1.5 hidden text-sm text-red-700 peer-user-invalid:block dark:text-red-400">Indiquez votre nom (2 caractères minimum).</p>
+                <label for="nom" class="block text-sm font-semibold text-stone-900 dark:text-white">
+                  Nom
+                  <span aria-hidden="true" class="text-wine dark:text-gold">*</span>
+                </label>
+                <input
+                  id="nom"
+                  name="nom"
+                  type="text"
+                  required
+                  minlength="2"
+                  autocomplete="name"
+                  aria-describedby="nom-erreur"
+                  class="peer mt-2 block w-full rounded-lg border border-stone-300 bg-white px-4 py-3 text-stone-900 focus-ring user-invalid:border-red-600 focus:border-wine dark:border-stone-700 dark:bg-stone-950 dark:text-white dark:user-invalid:border-red-400 dark:focus:border-gold" />
+                <p id="nom-erreur" class="mt-1.5 hidden text-sm text-red-700 peer-user-invalid:block dark:text-red-400">
+                  Indiquez votre nom (2 caractères minimum).
+                </p>
               </div>
 
               <div>
-                <label for="email" class="block text-sm font-semibold text-stone-900 dark:text-white">E-mail <span aria-hidden="true" class="text-wine dark:text-gold">*</span></label>
-                <input id="email" name="email" type="email" required autocomplete="email" aria-describedby="email-erreur"
-                  class="peer mt-2 block w-full rounded-lg border border-stone-300 bg-white px-4 py-3 text-stone-900 focus-ring focus:border-wine user-invalid:border-red-600 dark:border-stone-700 dark:bg-stone-950 dark:text-white dark:focus:border-gold dark:user-invalid:border-red-400" />
-                <p id="email-erreur" class="mt-1.5 hidden text-sm text-red-700 peer-user-invalid:block dark:text-red-400">Indiquez une adresse e-mail valide (nom@exemple.fr).</p>
+                <label for="email" class="block text-sm font-semibold text-stone-900 dark:text-white">
+                  E-mail
+                  <span aria-hidden="true" class="text-wine dark:text-gold">*</span>
+                </label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  required
+                  autocomplete="email"
+                  aria-describedby="email-erreur"
+                  class="peer mt-2 block w-full rounded-lg border border-stone-300 bg-white px-4 py-3 text-stone-900 focus-ring user-invalid:border-red-600 focus:border-wine dark:border-stone-700 dark:bg-stone-950 dark:text-white dark:user-invalid:border-red-400 dark:focus:border-gold" />
+                <p
+                  id="email-erreur"
+                  class="mt-1.5 hidden text-sm text-red-700 peer-user-invalid:block dark:text-red-400">
+                  Indiquez une adresse e-mail valide (nom@exemple.fr).
+                </p>
               </div>
 
               <div>
-                <label for="tel" class="block text-sm font-semibold text-stone-900 dark:text-white">Téléphone <span class="font-normal text-stone-600 dark:text-stone-400">(facultatif)</span></label>
-                <input id="tel" name="tel" type="tel" autocomplete="tel" pattern="^(?:(?:\+|00)33|0)\s?[1-9](?:[\s.\-]?\d{2}){4}$" aria-describedby="tel-erreur"
-                  class="peer mt-2 block w-full rounded-lg border border-stone-300 bg-white px-4 py-3 text-stone-900 focus-ring focus:border-wine user-invalid:border-red-600 dark:border-stone-700 dark:bg-stone-950 dark:text-white dark:focus:border-gold dark:user-invalid:border-red-400" />
-                <p id="tel-erreur" class="mt-1.5 hidden text-sm text-red-700 peer-user-invalid:block dark:text-red-400">Format attendu : 01 42 00 00 00.</p>
+                <label for="tel" class="block text-sm font-semibold text-stone-900 dark:text-white">
+                  Téléphone
+                  <span class="font-normal text-stone-600 dark:text-stone-400">(facultatif)</span>
+                </label>
+                <input
+                  id="tel"
+                  name="tel"
+                  type="tel"
+                  autocomplete="tel"
+                  pattern="^(?:(?:\+|00)33|0)\s?[1-9](?:[\s.\-]?\d{2}){4}$"
+                  aria-describedby="tel-erreur"
+                  class="peer mt-2 block w-full rounded-lg border border-stone-300 bg-white px-4 py-3 text-stone-900 focus-ring user-invalid:border-red-600 focus:border-wine dark:border-stone-700 dark:bg-stone-950 dark:text-white dark:user-invalid:border-red-400 dark:focus:border-gold" />
+                <p id="tel-erreur" class="mt-1.5 hidden text-sm text-red-700 peer-user-invalid:block dark:text-red-400">
+                  Format attendu : 01 42 00 00 00.
+                </p>
               </div>
 
               <div>
-                <label for="sujet" class="block text-sm font-semibold text-stone-900 dark:text-white">Sujet <span aria-hidden="true" class="text-wine dark:text-gold">*</span></label>
-                <select id="sujet" name="sujet" required aria-describedby="sujet-erreur"
-                  class="peer mt-2 block w-full rounded-lg border border-stone-300 bg-white px-4 py-3 text-stone-900 focus-ring focus:border-wine user-invalid:border-red-600 dark:border-stone-700 dark:bg-stone-950 dark:text-white dark:focus:border-gold dark:user-invalid:border-red-400">
+                <label for="sujet" class="block text-sm font-semibold text-stone-900 dark:text-white">
+                  Sujet
+                  <span aria-hidden="true" class="text-wine dark:text-gold">*</span>
+                </label>
+                <select
+                  id="sujet"
+                  name="sujet"
+                  required
+                  aria-describedby="sujet-erreur"
+                  class="peer mt-2 block w-full rounded-lg border border-stone-300 bg-white px-4 py-3 text-stone-900 focus-ring user-invalid:border-red-600 focus:border-wine dark:border-stone-700 dark:bg-stone-950 dark:text-white dark:user-invalid:border-red-400 dark:focus:border-gold">
                   <option value="" disabled selected>Choisir un sujet</option>
                   <option>Question générale</option>
                   <option>Allergies et régimes</option>
                   <option>Groupe ou événement privé</option>
                   <option>Autre</option>
                 </select>
-                <p id="sujet-erreur" class="mt-1.5 hidden text-sm text-red-700 peer-user-invalid:block dark:text-red-400">Choisissez un sujet.</p>
+                <p
+                  id="sujet-erreur"
+                  class="mt-1.5 hidden text-sm text-red-700 peer-user-invalid:block dark:text-red-400">
+                  Choisissez un sujet.
+                </p>
               </div>
 
               <div class="sm:col-span-2">
-                <label for="message" class="block text-sm font-semibold text-stone-900 dark:text-white">Message <span aria-hidden="true" class="text-wine dark:text-gold">*</span></label>
-                <textarea id="message" name="message" rows="5" required minlength="10" aria-describedby="message-erreur"
-                  class="peer mt-2 block w-full rounded-lg border border-stone-300 bg-white px-4 py-3 text-stone-900 focus-ring focus:border-wine user-invalid:border-red-600 dark:border-stone-700 dark:bg-stone-950 dark:text-white dark:focus:border-gold dark:user-invalid:border-red-400"></textarea>
-                <p id="message-erreur" class="mt-1.5 hidden text-sm text-red-700 peer-user-invalid:block dark:text-red-400">Écrivez au moins 10 caractères.</p>
+                <label for="message" class="block text-sm font-semibold text-stone-900 dark:text-white">
+                  Message
+                  <span aria-hidden="true" class="text-wine dark:text-gold">*</span>
+                </label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                  minlength="10"
+                  aria-describedby="message-erreur"
+                  class="peer mt-2 block w-full rounded-lg border border-stone-300 bg-white px-4 py-3 text-stone-900 focus-ring user-invalid:border-red-600 focus:border-wine dark:border-stone-700 dark:bg-stone-950 dark:text-white dark:user-invalid:border-red-400 dark:focus:border-gold"></textarea>
+                <p
+                  id="message-erreur"
+                  class="mt-1.5 hidden text-sm text-red-700 peer-user-invalid:block dark:text-red-400">
+                  Écrivez au moins 10 caractères.
+                </p>
               </div>
 
               <div class="group sm:col-span-2">
                 <div class="flex items-start gap-3">
-                  <input id="rgpd" name="rgpd" type="checkbox" required aria-describedby="rgpd-erreur" class="mt-1 size-5 shrink-0 accent-wine focus-ring dark:accent-gold" />
+                  <input
+                    id="rgpd"
+                    name="rgpd"
+                    type="checkbox"
+                    required
+                    aria-describedby="rgpd-erreur"
+                    class="mt-1 size-5 shrink-0 accent-wine focus-ring dark:accent-gold" />
                   <label for="rgpd" class="text-sm text-stone-600 dark:text-stone-400">
-                    J'accepte que mes informations servent à répondre à ma demande. <span aria-hidden="true" class="text-wine dark:text-gold">*</span>
+                    J'accepte que mes informations servent à répondre à ma demande.
+                    <span aria-hidden="true" class="text-wine dark:text-gold">*</span>
                   </label>
                 </div>
-                <p id="rgpd-erreur" class="mt-1.5 hidden text-sm text-red-700 group-has-[:user-invalid]:block dark:text-red-400">Cochez la case pour envoyer votre message.</p>
+                <p
+                  id="rgpd-erreur"
+                  class="mt-1.5 hidden text-sm text-red-700 group-has-[:user-invalid]:block dark:text-red-400">
+                  Cochez la case pour envoyer votre message.
+                </p>
               </div>
 
               <div class="sm:col-span-2">
@@ -217,7 +376,7 @@
             title="Plan d'accès au restaurant"
             src="https://www.openstreetmap.org/export/embed.html?bbox=2.335%2C48.862%2C2.353%2C48.871&amp;layer=mapnik&amp;marker=48.8667%2C2.3440"
             loading="lazy"
-            class="block aspect-[4/3] w-full md:aspect-[21/9] dark:invert dark:hue-rotate-180"></iframe>
+            class="block aspect-[4/3] w-full md:aspect-[21/9] dark:hue-rotate-180 dark:invert"></iframe>
         </div>
       </section>
 
@@ -226,41 +385,101 @@
         <div class="container-page grid gap-10 lg:grid-cols-3">
           <h2 class="section-title">Questions fréquentes</h2>
 
-          <div class="divide-y divide-stone-200 border-y border-stone-200 lg:col-span-2 dark:divide-stone-800 dark:border-stone-800">
+          <div
+            class="divide-y divide-stone-200 border-y border-stone-200 lg:col-span-2 dark:divide-stone-800 dark:border-stone-800">
             <details name="faq" class="group py-5">
-              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 rounded text-lg font-semibold text-stone-900 focus-ring hover:text-wine dark:text-white dark:hover:text-gold [&::-webkit-details-marker]:hidden">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 rounded text-lg font-semibold text-stone-900 focus-ring hover:text-wine dark:text-white dark:hover:text-gold [&::-webkit-details-marker]:hidden">
                 <span>Peut-on réserver pour un groupe ?</span>
-                <svg class="size-5 shrink-0 text-wine transition-transform duration-300 group-open:rotate-180 motion-reduce:transition-none dark:text-gold" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6" /></svg>
+                <svg
+                  class="size-5 shrink-0 text-wine transition-transform duration-300 group-open:rotate-180 motion-reduce:transition-none dark:text-gold"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
               </summary>
-              <p class="mt-3 max-w-prose leading-relaxed text-stone-600 dark:text-stone-400">Oui, jusqu'à 12 personnes en ligne. Au-delà, écrivez-nous avec la date et le nombre de convives, nous organisons la salle avec vous.</p>
+              <p class="mt-3 max-w-prose leading-relaxed text-stone-600 dark:text-stone-400">
+                Oui, jusqu'à 12 personnes en ligne. Au-delà, écrivez-nous avec la date et le nombre de convives, nous
+                organisons la salle avec vous.
+              </p>
             </details>
             <details name="faq" class="group py-5">
-              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 rounded text-lg font-semibold text-stone-900 focus-ring hover:text-wine dark:text-white dark:hover:text-gold [&::-webkit-details-marker]:hidden">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 rounded text-lg font-semibold text-stone-900 focus-ring hover:text-wine dark:text-white dark:hover:text-gold [&::-webkit-details-marker]:hidden">
                 <span>Comment annuler ou modifier ma réservation ?</span>
-                <svg class="size-5 shrink-0 text-wine transition-transform duration-300 group-open:rotate-180 motion-reduce:transition-none dark:text-gold" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6" /></svg>
+                <svg
+                  class="size-5 shrink-0 text-wine transition-transform duration-300 group-open:rotate-180 motion-reduce:transition-none dark:text-gold"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
               </summary>
-              <p class="mt-3 max-w-prose leading-relaxed text-stone-600 dark:text-stone-400">Répondez à l'e-mail de confirmation ou appelez-nous au 01 42 00 00 00, au plus tard deux heures avant votre créneau.</p>
+              <p class="mt-3 max-w-prose leading-relaxed text-stone-600 dark:text-stone-400">
+                Répondez à l'e-mail de confirmation ou appelez-nous au 01 42 00 00 00, au plus tard deux heures avant
+                votre créneau.
+              </p>
             </details>
             <details name="faq" class="group py-5">
-              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 rounded text-lg font-semibold text-stone-900 focus-ring hover:text-wine dark:text-white dark:hover:text-gold [&::-webkit-details-marker]:hidden">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 rounded text-lg font-semibold text-stone-900 focus-ring hover:text-wine dark:text-white dark:hover:text-gold [&::-webkit-details-marker]:hidden">
                 <span>Avez-vous des options végétariennes ou sans gluten ?</span>
-                <svg class="size-5 shrink-0 text-wine transition-transform duration-300 group-open:rotate-180 motion-reduce:transition-none dark:text-gold" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6" /></svg>
+                <svg
+                  class="size-5 shrink-0 text-wine transition-transform duration-300 group-open:rotate-180 motion-reduce:transition-none dark:text-gold"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
               </summary>
-              <p class="mt-3 max-w-prose leading-relaxed text-stone-600 dark:text-stone-400">La carte propose un burger végétarien. Pour une allergie ou un régime particulier, précisez-le à la réservation : la cuisine adapte ce qu'elle peut.</p>
+              <p class="mt-3 max-w-prose leading-relaxed text-stone-600 dark:text-stone-400">
+                La carte propose un burger végétarien. Pour une allergie ou un régime particulier, précisez-le à la
+                réservation : la cuisine adapte ce qu'elle peut.
+              </p>
             </details>
             <details name="faq" class="group py-5">
-              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 rounded text-lg font-semibold text-stone-900 focus-ring hover:text-wine dark:text-white dark:hover:text-gold [&::-webkit-details-marker]:hidden">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 rounded text-lg font-semibold text-stone-900 focus-ring hover:text-wine dark:text-white dark:hover:text-gold [&::-webkit-details-marker]:hidden">
                 <span>Le restaurant est-il accessible aux personnes à mobilité réduite ?</span>
-                <svg class="size-5 shrink-0 text-wine transition-transform duration-300 group-open:rotate-180 motion-reduce:transition-none dark:text-gold" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6" /></svg>
+                <svg
+                  class="size-5 shrink-0 text-wine transition-transform duration-300 group-open:rotate-180 motion-reduce:transition-none dark:text-gold"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
               </summary>
-              <p class="mt-3 max-w-prose leading-relaxed text-stone-600 dark:text-stone-400">La salle est de plain-pied. Dites-nous à la réservation si vous avez besoin d'une table avec plus d'espace.</p>
+              <p class="mt-3 max-w-prose leading-relaxed text-stone-600 dark:text-stone-400">
+                La salle est de plain-pied. Dites-nous à la réservation si vous avez besoin d'une table avec plus
+                d'espace.
+              </p>
             </details>
             <details name="faq" class="group py-5">
-              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 rounded text-lg font-semibold text-stone-900 focus-ring hover:text-wine dark:text-white dark:hover:text-gold [&::-webkit-details-marker]:hidden">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 rounded text-lg font-semibold text-stone-900 focus-ring hover:text-wine dark:text-white dark:hover:text-gold [&::-webkit-details-marker]:hidden">
                 <span>Acceptez-vous les chiens ?</span>
-                <svg class="size-5 shrink-0 text-wine transition-transform duration-300 group-open:rotate-180 motion-reduce:transition-none dark:text-gold" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6" /></svg>
+                <svg
+                  class="size-5 shrink-0 text-wine transition-transform duration-300 group-open:rotate-180 motion-reduce:transition-none dark:text-gold"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
               </summary>
-              <p class="mt-3 max-w-prose leading-relaxed text-stone-600 dark:text-stone-400">Oui, en terrasse. En salle, seuls les chiens guides sont admis.</p>
+              <p class="mt-3 max-w-prose leading-relaxed text-stone-600 dark:text-stone-400">
+                Oui, en terrasse. En salle, seuls les chiens guides sont admis.
+              </p>
             </details>
           </div>
         </div>
@@ -281,14 +500,50 @@
     <footer class="bg-stone-900 text-sm text-stone-400 dark:border-t dark:border-stone-800 dark:bg-black">
       <div class="container-page grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
         <div>
-          <p class="font-display text-xl font-bold text-white">Nom du restaurant</p>
-          <p class="mt-3 max-w-xs leading-relaxed">Description du restaurant à définir.</p>
+          <p class="flex items-center gap-2.5 font-display text-xl font-bold text-white">
+            <svg class="size-9 shrink-0 text-gold" aria-hidden="true" viewBox="0 0 64 64" fill="currentColor">
+              <mask id="logo-footer">
+                <rect width="64" height="64" fill="#fff" />
+                <g fill="#000">
+                  <ellipse cx="25" cy="26" rx="1.6" ry="1" transform="rotate(-25 25 26)" />
+                  <ellipse cx="32" cy="23" rx="1.6" ry="1" />
+                  <ellipse cx="39" cy="26" rx="1.6" ry="1" transform="rotate(25 39 26)" />
+                  <ellipse cx="29" cy="31" rx="1.6" ry="1" transform="rotate(-10 29 31)" />
+                  <ellipse cx="36" cy="31" rx="1.6" ry="1" transform="rotate(10 36 31)" />
+                  <path d="M7.5 23.5 L1 14 L7 15.5 Z M56.5 23.5 L63 14 L57 15.5 Z" />
+                </g>
+              </mask>
+              <g mask="url(#logo-footer)">
+                <path
+                  d="M27 20 L24.5 11 M37 20 L39.5 11 M13 34 L8 28 M51 34 L56 28"
+                  stroke="currentColor"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  fill="none" />
+                <circle cx="24" cy="9.5" r="3" />
+                <circle cx="40" cy="9.5" r="3" />
+                <circle cx="7" cy="23" r="6" />
+                <circle cx="57" cy="23" r="6" />
+                <path d="M12 36 C12 25 21 18 32 18 C43 18 52 25 52 36 Z" />
+                <rect x="11" y="39" width="42" height="5" rx="2.5" />
+                <path d="M13 47 H51 V48 A5 5 0 0 1 46 53 H18 A5 5 0 0 1 13 48 Z" />
+              </g>
+            </svg>
+            Le Pâté de crabe
+          </p>
+          <p class="mt-3 max-w-xs leading-relaxed">
+            Burgers faits maison au cœur de Paris : viande hachée chaque matin, frites coupées sur place.
+          </p>
         </div>
         <div>
           <h2 class="font-sans text-base font-semibold text-white">Horaires</h2>
           <dl class="mt-3 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1">
             <dt>Mar – Ven</dt>
-            <dd>12h – 14h30<br />19h – 22h30</dd>
+            <dd>
+              12h – 14h30
+              <br />
+              19h – 22h30
+            </dd>
             <dt>Sam – Dim</dt>
             <dd>12h – 23h</dd>
             <dt>Lundi</dt>
@@ -315,7 +570,7 @@
       </div>
       <div class="border-t border-stone-800">
         <div class="container-page flex flex-col gap-3 py-6 sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 Nom du restaurant. Projet étudiant ESGI.</p>
+          <p>© 2026 Le Pâté de crabe. Projet étudiant ESGI.</p>
           <ul class="flex gap-6">
             <li><a href="#" class="footer-link">Instagram</a></li>
             <li><a href="#" class="footer-link">Facebook</a></li>

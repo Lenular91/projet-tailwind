@@ -1,0 +1,25 @@
+<!-- favicon : le logo en crème sur un carré bordeaux -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#7a1f2b" />
+  <mask id="m">
+    <rect width="64" height="64" fill="#fff" />
+    <g fill="#000">
+      <ellipse cx="25" cy="26" rx="1.6" ry="1" transform="rotate(-25 25 26)" />
+      <ellipse cx="32" cy="23" rx="1.6" ry="1" />
+      <ellipse cx="39" cy="26" rx="1.6" ry="1" transform="rotate(25 39 26)" />
+      <ellipse cx="29" cy="31" rx="1.6" ry="1" transform="rotate(-10 29 31)" />
+      <ellipse cx="36" cy="31" rx="1.6" ry="1" transform="rotate(10 36 31)" />
+      <path d="M7.5 23.5 L1 14 L7 15.5 Z M56.5 23.5 L63 14 L57 15.5 Z" />
+    </g>
+  </mask>
+  <g mask="url(#m)" fill="#faf6ef" transform="translate(6.4 6.4) scale(0.8)">
+    <path d="M27 20 L24.5 11 M37 20 L39.5 11 M13 34 L8 28 M51 34 L56 28" stroke="#faf6ef" stroke-width="3" stroke-linecap="round" fill="none" />
+    <circle cx="24" cy="9.5" r="3" />
+    <circle cx="40" cy="9.5" r="3" />
+    <circle cx="7" cy="23" r="6" />
+    <circle cx="57" cy="23" r="6" />
+    <path d="M12 36 C12 25 21 18 32 18 C43 18 52 25 52 36 Z" />
+    <rect x="11" y="39" width="42" height="5" rx="2.5" />
+    <path d="M13 47 H51 V48 A5 5 0 0 1 46 53 H18 A5 5 0 0 1 13 48 Z" />
+  </g>
+</svg>
